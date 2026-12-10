@@ -13,6 +13,8 @@ AI engineering at Julius Baer (via UST), CaixaBank Tech, Intralinks, Reale and V
 | Project | What it shows |
 |---|---|
 | [spanish-insurance-law-rag](https://github.com/dejaimenpax/spanish-insurance-law-rag) | RAG over Spanish insurance law with article-level citations, abstention, hybrid retrieval + reranking (MRR 0.76 → 0.91 on a 177-question eval set), CI and one-command Docker deploy |
+| [matemapi](https://github.com/dejaimenpax/matemapi) | Full-stack maths practice platform (React, Express, MongoDB, JWT roles), built over a year with 30 merged PRs |
+| [TFGGrobnerJaime](https://github.com/dejaimenpax/TFGGrobnerJaime) | Buchberger's algorithm from scratch in Python, applied to graph colouring and timetabling |
 
 **Stack:** Java / Spring · Python · FastAPI · Qdrant · Claude & LLM evaluation · Docker ·
 GitHub Actions · statistics and time series
