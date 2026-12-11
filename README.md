@@ -6,7 +6,7 @@ tested and running in production.
 
 Computer Engineer and Mathematician (URJC double degree), currently doing a Master's in Actuarial
 and Financial Sciences and a PhD on nowcasting financial market stress. Before A&M: backend and
-AI engineering at Julius Baer (via UST), CaixaBank Tech, Intralinks, Reale and Vodafone.
+AI engineering at Julius Baer (via UST), CaixaBank Tech, SS&C, Reale and Vodafone.
 
 **Featured**
 
